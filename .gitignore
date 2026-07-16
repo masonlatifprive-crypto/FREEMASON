@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+chat_history.db
+chat_history.csv
+node_modules/
+mobile/android/
+mobile/ios/
+build/
+dist/
+*.apk
+*.aab
